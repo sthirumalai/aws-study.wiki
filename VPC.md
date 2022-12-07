@@ -1,3 +1,5 @@
+**AWS Solution Architect Study Guide**
+
 Virtual private cloud
 
 Logically isolated network on the cloud
@@ -7,4 +9,5 @@ Logically isolated network on the cloud
 - Elastic IP address
 - Enable hybrid cloud
 - Single tenant dedicated server hardware
+
 
